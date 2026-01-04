@@ -273,7 +273,6 @@
     (ok new-license-id)
   )
 )
-
 ;; Pay royalties
 (define-public (pay-royalty
     (license-id uint)
