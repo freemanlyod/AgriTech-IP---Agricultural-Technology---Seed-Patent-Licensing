@@ -150,7 +150,6 @@
 )
 
 ;; Public functions
-
 ;; Register a new patent
 (define-public (register-patent 
     (name (string-ascii 100))
@@ -209,7 +208,6 @@
     (ok new-patent-id)
   )
 )
-
 ;; Purchase a license
 (define-public (purchase-license
     (patent-id uint)
