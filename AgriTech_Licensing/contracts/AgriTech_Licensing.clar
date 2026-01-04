@@ -397,7 +397,6 @@
     (ok true)
   )
 )
-
 ;; Update patent status
 (define-public (update-patent-status (patent-id uint) (active bool))
   (let
