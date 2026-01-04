@@ -415,7 +415,6 @@
     (ok true)
   )
 )
-
 ;; Update license terms (by licensor)
 (define-public (update-license-fee (patent-id uint) (new-fee uint))
   (let
