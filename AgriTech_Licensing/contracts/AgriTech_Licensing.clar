@@ -88,7 +88,6 @@
   { license-id: uint }
   { nonce: uint }
 )
-
 ;; Patent transfer history
 (define-map transfer-history
   { patent-id: uint, transfer-id: uint }
