@@ -44,7 +44,6 @@
     metadata-uri: (string-ascii 256)
   }
 )
-
 ;; License Registry
 (define-map licenses
   { license-id: uint }
